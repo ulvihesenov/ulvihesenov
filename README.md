@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Ulvi Həsənov 👋
 
-<!--
-**ulvihesenov/ulvihesenov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Penetration Tester  
+🌐 Focus: Network Security + Web Pentesting  
+🐧 Tools: Kali Linux, Nmap, Wireshark  
+📍  Azerbaijan  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+## 🔐 Currently Learning
+
+- Deep diving into Nmap & network enumeration
+- Sharing my journey on YouTube
+
+
+
+
+## 🛠️ Skills
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+
+
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat&logoColor=white)
+
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+
+
+
+
+
+## 📜 Target Certifications
+
+- [ ] eJPT 
+- [ ] OSCP 
+
+
+
+
+
+## 📺 YouTube Channel
+
+> Documenting my cybersecurity learning journey.
+
+[Watch here →](https://youtu.be/oNilZy4hzcg?si=jvM6_kxosIINprok)
